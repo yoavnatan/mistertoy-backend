@@ -1,0 +1,20 @@
+{
+  "name": "mistertoy-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "cryptr": "^6.2.0",
+    "express": "^5.1.0",
+    "follow-redirects": "^1.15.3"
+  }
+}
