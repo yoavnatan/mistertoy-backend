@@ -14,8 +14,8 @@ const corsOptions = {
     origin: [
         'http://127.0.0.1:8080',
         'http://localhost:8080',
-        'http://127.0.0.1:5173',
-        'http://localhost:5173'
+        'http://127.0.0.1:5175',
+        'http://localhost:5175'
     ],
     credentials: true
 }
@@ -32,9 +32,10 @@ app.set('query parser', 'extended')
 app.get('/api/toy', (req, res) => {
     const filterBy = {
         txt: req.query.txt || '',
-        minSpeed: +req.query.minSpeed || 0,
+        inStock: req.query.inStock,
         maxPrice: +req.query.maxPrice || 0,
         pageIdx: req.query.pageIdx || undefined,
+        labels: req.query.labels || []
     }
     toyService.query(filterBy)
         .then(toys => res.send(toys))
@@ -48,6 +49,12 @@ app.get('/api/toy/:toyId', (req, res) => {
     const { toyId } = req.params
 
     toyService.getById(toyId)
+        .then(toy => {
+            !toy.msgs
+                ? toy.msgs = ['dummy msg']
+                : toy.msgs.push('dummy msg')
+            return toy
+        })
         .then(toy => res.send(toy))
         .catch(err => {
             loggerService.error('Cannot get toy', err)
@@ -56,15 +63,18 @@ app.get('/api/toy/:toyId', (req, res) => {
 })
 
 app.post('/api/toy', (req, res) => {
-    const loggedinUser = userService.validateToken(req.cookies.loginToken)
-    if (!loggedinUser) return res.status(401).send('Cannot add toy')
+    // const loggedinUser = userService.validateToken(req.cookies.loginToken)
+    // if (!loggedinUser) return res.status(401).send('Cannot add toy')
 
     const toy = {
-        vendor: req.body.vendor,
+
+        name: req.body.name,
         price: +req.body.price,
-        speed: +req.body.speed,
+        labels: req.body.labels || [],
+        inStock: req.body.inStock,
+        imgUrl: req.body.imgUrl
     }
-    toyService.save(toy, loggedinUser)
+    toyService.save(toy)
         .then(savedToy => res.send(savedToy))
         .catch(err => {
             loggerService.error('Cannot save toy', err)
@@ -73,16 +83,16 @@ app.post('/api/toy', (req, res) => {
 })
 
 app.put('/api/toy/:id', (req, res) => {
-    const loggedinUser = userService.validateToken(req.cookies.loginToken)
-    if (!loggedinUser) return res.status(401).send('Cannot update toy')
-
+    // const loggedinUser = userService.validateToken(req.cookies.loginToken)
+    // if (!loggedinUser) return res.status(401).send('Cannot update toy')
+    console.log(req.body)
     const toy = {
         _id: req.params.id,
-        vendor: req.body.vendor,
+        name: req.body.name,
         price: +req.body.price,
-        speed: +req.body.speed,
+        inStock: req.body.inStock,
     }
-    toyService.save(toy, loggedinUser)
+    toyService.save(toy)
         .then(savedToy => res.send(savedToy))
         .catch(err => {
             loggerService.error('Cannot save toy', err)
@@ -91,11 +101,11 @@ app.put('/api/toy/:id', (req, res) => {
 })
 
 app.delete('/api/toy/:toyId', (req, res) => {
-    const loggedinUser = userService.validateToken(req.cookies.loginToken)
-    if (!loggedinUser) return res.status(401).send('Cannot remove toy')
+    // const loggedinUser = userService.validateToken(req.cookies.loginToken)
+    // if (!loggedinUser) return res.status(401).send('Cannot remove toy')
 
     const { toyId } = req.params
-    toyService.remove(toyId, loggedinUser)
+    toyService.remove(toyId)
         .then(() => res.send('Removed!'))
         .catch(err => {
             loggerService.error('Cannot remove toy', err)

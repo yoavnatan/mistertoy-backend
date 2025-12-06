@@ -1,8 +1,28 @@
 [
     {
+        "name": "ddd Run Deluxe",
+        "labels": [
+            "Baby",
+            "Outdoor"
+        ],
+        "inStock": false,
+        "imgUrl": "https://robohash.org/Fr0IyS",
+        "_id": "RvtYj",
+        "price": 70,
+        "msgs": [
+            "dummy msg",
+            "dummy msg",
+            "dummy msg",
+            "dummy msg"
+        ]
+    },
+    {
         "name": "Foam Dart Blaster",
-        "price": "",
-        "labels": 1764609495712,
+        "price": 112,
+        "labels": [
+            "Battery Powered",
+            "Outdoor"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/5CKg0A",
         "_id": "5CKg0A",
@@ -10,8 +30,11 @@
     },
     {
         "name": "Marble Run Deluxe",
-        "price": "",
-        "labels": 1764609274167,
+        "price": 70,
+        "labels": [
+            "Educational",
+            "Building"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/VzGP1E",
         "_id": "VzGP1E",
@@ -19,8 +42,11 @@
     },
     {
         "name": "Giant Teddy Bear",
-        "price": "",
-        "labels": 1764580660281,
+        "price": 95,
+        "labels": [
+            "Plush",
+            "Baby"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/bwnPuq",
         "_id": "bwnPuq",
@@ -28,8 +54,11 @@
     },
     {
         "name": "Mini Drone Kids",
-        "price": "",
-        "labels": 1764538353505,
+        "price": 140,
+        "labels": [
+            "Electronic",
+            "Fantasy"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/4eJm7h",
         "_id": "4eJm7h",
@@ -37,8 +66,11 @@
     },
     {
         "name": "Art & Craft Box",
-        "price": "",
-        "labels": 1764599373641,
+        "price": 66,
+        "labels": [
+            "Educational",
+            "Baby"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/cjuDBV",
         "_id": "cjuDBV",
@@ -46,8 +78,11 @@
     },
     {
         "name": "Light Saber Toy",
-        "price": "",
-        "labels": 1764535375271,
+        "price": 87,
+        "labels": [
+            "Fantasy",
+            "Electronic"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/j6pCNB",
         "_id": "j6pCNB",
@@ -55,8 +90,11 @@
     },
     {
         "name": "Bubble Maker Machine",
-        "price": "",
-        "labels": 1764567898531,
+        "price": 59,
+        "labels": [
+            "Outdoor",
+            "Baby"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/ZjvBEA",
         "_id": "ZjvBEA",
@@ -64,8 +102,11 @@
     },
     {
         "name": "Walkie Talkie Kids",
-        "price": "",
-        "labels": 1764598712077,
+        "price": 110,
+        "labels": [
+            "Electronic",
+            "Outdoor"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/aMVeZu",
         "_id": "aMVeZu",
@@ -73,8 +114,10 @@
     },
     {
         "name": "Water Gun XL",
-        "price": "",
-        "labels": 1764558874048,
+        "price": 52,
+        "labels": [
+            "Outdoor"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/y1u5px",
         "_id": "y1u5px",
@@ -82,8 +125,11 @@
     },
     {
         "name": "Dinosaur Egg Surprise",
-        "price": "",
-        "labels": 1764583328166,
+        "price": 68,
+        "labels": [
+            "Fantasy",
+            "Baby"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/KPFnEC",
         "_id": "KPFnEC",
@@ -91,26 +137,22 @@
     },
     {
         "name": "Soccer Ball Kids",
-        "price": "",
-        "labels": 1764547953303,
+        "price": 74,
+        "labels": [
+            "Outdoor"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/UPm8dv",
         "_id": "UPm8dv",
         "createdAt": 1764547953303
     },
     {
-        "name": "Giraffe Plush Large",
-        "price": "",
-        "labels": 1764577756565,
-        "inStock": true,
-        "imgUrl": "https://robohash.org/Fr0IyS",
-        "_id": "Fr0IyS",
-        "createdAt": 1764577756565
-    },
-    {
         "name": "RC Helicopter Mini",
-        "price": "",
-        "labels": 1764572741886,
+        "price": 128,
+        "labels": [
+            "Vehicle",
+            "Electronic"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/Hu6bge",
         "_id": "Hu6bge",
@@ -118,8 +160,11 @@
     },
     {
         "name": "Musical Drum Baby",
-        "price": "",
-        "labels": 1764580759719,
+        "price": 82,
+        "labels": [
+            "Baby",
+            "Electronic"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/vKor8p",
         "_id": "vKor8p",
@@ -127,8 +172,11 @@
     },
     {
         "name": "Kinetic Sand Pack",
-        "price": "",
-        "labels": 1764602654494,
+        "price": 69,
+        "labels": [
+            "Educational",
+            "Building"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/IdohFF",
         "_id": "IdohFF",
@@ -136,8 +184,11 @@
     },
     {
         "name": "Building Bricks Pack",
-        "price": "",
-        "labels": 1764589421168,
+        "price": 104,
+        "labels": [
+            "Building",
+            "Educational"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/EWO3OA",
         "_id": "EWO3OA",
@@ -145,8 +196,11 @@
     },
     {
         "name": "Soft Bear Nightlight",
-        "price": "",
-        "labels": 1764548603372,
+        "price": 92,
+        "labels": [
+            "Baby",
+            "Plush"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/wIrq7Z",
         "_id": "wIrq7Z",
@@ -154,8 +208,11 @@
     },
     {
         "name": "Ballet Doll",
-        "price": "",
-        "labels": 1764530050567,
+        "price": 79,
+        "labels": [
+            "Baby",
+            "Plush"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/4WdPu5",
         "_id": "4WdPu5",
@@ -163,8 +220,10 @@
     },
     {
         "name": "Puzzle Animals 50",
-        "price": "",
-        "labels": 1764606887196,
+        "price": 64,
+        "labels": [
+            "Educational"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/W9VxoS",
         "_id": "W9VxoS",
@@ -172,8 +231,11 @@
     },
     {
         "name": "RC Helicopter Mini",
-        "price": "",
-        "labels": 1764553559847,
+        "price": 121,
+        "labels": [
+            "Vehicle",
+            "Electronic"
+        ],
         "inStock": true,
         "imgUrl": "https://robohash.org/Sw22QD",
         "_id": "Sw22QD",
